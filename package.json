@@ -1,0 +1,16 @@
+{
+  "name": "tasks-crud-api",
+  "version": "1.0.0",
+  "description": "API de gerenciamento de tarefas (CRUD) com importação via CSV",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "import": "node src/streams/import-csv.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "csv-parse": "^7.0.3"
+  }
+}
